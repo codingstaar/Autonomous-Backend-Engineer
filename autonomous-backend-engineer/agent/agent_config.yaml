@@ -1,0 +1,8 @@
+model: "gemini-pro"
+workspace_root: "../generated"
+max_iterations: 10
+tools:
+  - create_file
+  - read_file
+  - run_command
+  - list_files
