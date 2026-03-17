@@ -2,7 +2,7 @@ import subprocess
 
 def run_command(command: str):
     """
-    Runs a shell command and returns the output.
+    Runs a shell command and returns the output
     """
     print(f"Running command: {command}")
     try:
